@@ -10,4 +10,5 @@ Principle of Keccak
 ## Padding Function
 
 # Process
-
+## Absorbs
+## Squeezed Out
