@@ -1,7 +1,7 @@
 Principle of Keccak
 
 # Overview
-## Keccak 簡介：
+## Keccak 簡介
 Keccak 是一種海綿函式，而它之所以稱為海棉函式，是因為運作模式包含 Absorbing 吸入 input message bits， Squeezing 擠出 output 作為最後的 Hash value
 
 ![](https://i.imgur.com/wjy8EJC.png)
@@ -26,7 +26,7 @@ Keccak 是一種海綿函式，而它之所以稱為海棉函式，是因為運�
      * 若此時產生的 State length >= n bits 就將 Output 出的 State 的前 n bits 的字串作為 Hash value
      * 若無則再將 State 放入 function f 中, 直到產生 n bits 以上的 State 為止
 
-### Keccak 支援 SHA-3 的種類：
+### Keccak 支援 SHA-3 的種類
 - n = 224: Keccak [ r = 1152 ,c = 448 ]
 - **n = 256: Keccak [ r = 1088 ,c = 512 ]** (在此使用的是 Keccak 256, 256 的意思是 output 長度為 256 bits)
 - n = 384: Keccak [ r = 832 ,c = 768 ]
