@@ -2,7 +2,7 @@ Principle of Keccak
 
 # Overview
 ## Keccak 簡介：
-Keccak 是一種海綿函式，而 Keccak 之所以稱為海棉函式，是因為運作模式包含 Absorbing 吸入 input ， Squeezing 擠出 output
+Keccak 是一種海綿函式，而它之所以稱為海棉函式，是因為運作模式包含 Absorbing 吸入 input ， Squeezing 擠出 output
 
 ![](https://i.imgur.com/rSjdxeG.png)
 
