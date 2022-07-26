@@ -9,6 +9,8 @@ Keccak 是一種海綿函式，而它之所以稱為海棉函式，是因為運�
 由上圖可知，過程中我們會經歷三個階段：
 
 1. Padding Message 階段：  將 Message pad 成 100...01 的格式，並且將 Message 分割成一個一個 r bit 的 blocks
+2. Absorbing 階段： 
+3. Squeezing 階段：
 
 ### Keccak 支援 SHA-3 的種類：
 - n = 224: Keccak [ r = 1152 ,c = 448 ]
