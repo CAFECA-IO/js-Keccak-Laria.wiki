@@ -7,8 +7,12 @@ Keccak 是一種海綿函式，而它之所以稱為海棉函式，是因為運�
 ![](https://i.imgur.com/wjy8EJC.png)
 
 由上圖可知，過程中我們會經歷三個階段： (Notes: 以下用到的 n 為 output length , r 為 bitrate （中間處理 message 的長度）, c 為 capacity （與 security 相關))
-1. Padding Message 階段：  將 Message pad 成 100...01 的格式，並且將 Message 分割成一個一個 r bit 的 blocks
-2. Absorbing 階段： 產生一個 r + c = 1600 bits 的
+1. Padding Message 階段：  
+ > 將 Message pad 成 100...01 的格式，並且將 Message 分割成一個一個 r bit 的 P block
+2. Absorbing 階段：
+ > 
+ > 產生一個 r + c = 1600 bits 的 State, 而 State 的格式為 0000..000 (全部為 0, 共 1600 bits)
+ > 針對每個 P block 和 State 做 XOR 運算
 3. Squeezing 階段：
 
 ### Keccak 支援 SHA-3 的種類：
