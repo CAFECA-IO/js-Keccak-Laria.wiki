@@ -7,10 +7,12 @@ Principle of Keccak
 - n = 224: Keccak[ r = 1152 ,c = 448 ]
 - n = 224: Keccak[ r = 1152 ,c = 448 ]
 
-備註：
+**備註：**
 
 n 為 output length
+
 r 為 bitrate
+
 c 為 capacity
 
 
