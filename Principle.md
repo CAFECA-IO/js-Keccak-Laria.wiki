@@ -17,12 +17,14 @@ Keccak 是一種海綿函式，而它之所以稱為海棉函式，是因為運�
    * 產生一個 r + c = 1600 bits 的 State, 而 State 的格式為 0000..000 (全部為 0, 共 1600 bits)
    * 將所有 P block pad 0 到滿足 r + c = 1600 bits
    * 針對每個 P block 和 State 做 XOR 運算
-   * 將 State 放入 function f 中
+   * 將 State 放入 function f 中進行運算
 
 3. Squeezing 階段：
    * Output 產生前 r bits 的 State 作為 Z0
-   * 將所有 P block pad 0 到滿足 r + c = 1600 bits
    * 如果 Z0 的長度 > output length n -> 將 Output 出的 State 的前 n bits 的字串作為 Hash value
+   * 反之，如果 Z0 的長度 < output length n -> 將 State 重新放入 function f 做計算，再產生一個 State, 
+     * 若此時產生的 State length >= n bits 就 output 前 n bits 的 State
+     * 若無則再將 State 放入 function f 中, 直到產生 n bits 以上的 State 為止
 
 ### Keccak 支援 SHA-3 的種類：
 - n = 224: Keccak [ r = 1152 ,c = 448 ]
