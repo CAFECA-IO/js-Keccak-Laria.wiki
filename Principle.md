@@ -40,6 +40,11 @@ Keccak 是一種海綿函式，而之所以稱為海棉函式，是因為運作�
      * 若此時產生的 State length >= n bits 就將 Output 出的 State 的前 n bits 的字串作為 Hash value
      * 若無則再將 State 放入 function f 中 ， 直到產生 n bits 以上的 State 為止
 
+若轉換成 pseudo code 則為如下：
+![](https://i.imgur.com/7MOJYvO.png)
+
+由上述的 Definition Details 可以簡化成以下函式：
+![](https://i.imgur.com/wjy8EJC.png)
 
 # Structure
 ## State Memory
