@@ -2,10 +2,12 @@ Principle of Keccak
 
 # Overview
 ## Keccak 簡介
-Keccak 是一種 Hash 函式，而所謂的 Hash 函式具有單向特性，也就是輸入值經由 Hash 函式產生出來的輸出有不可回推的特性。
-## Hash function 之一 ： 密碼雜湊函式
- 
-## Keccak 應用場域
+Keccak 是一種 Hash 函式，而所謂的 Hash 函式具有單向特性，也就是輸入值經由 Hash 函式產生出來的輸出有不可回推的特性。據分類來說，Keccak 為 Hash 函式中的密碼雜湊函式（Cryptographic Hash Function)，這種類型的函式所得出的輸出值不會有衝突 (collision) 的情況，因此區塊鏈中，都是使用密碼雜湊函式來進行 Hash 相關的運算。
+在密碼雜湊函式中，有幾個常見的系列：MD5、SHA 系列，而其中 Bitcoin 採取的就是 SHA 系列中的 SHA-256。
+
+
+
+
 
 
 ### Keccak 支援 SHA-3 的種類
