@@ -12,6 +12,7 @@ Keccak 是一種海綿函式，而它之所以稱為海棉函式，是因為運�
 2. Absorbing 階段：
  > 
  > 產生一個 r + c = 1600 bits 的 State, 而 State 的格式為 0000..000 (全部為 0, 共 1600 bits)
+ 
  > 針對每個 P block 和 State 做 XOR 運算
 3. Squeezing 階段：
 
