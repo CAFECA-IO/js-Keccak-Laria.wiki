@@ -4,7 +4,7 @@ Principle of Keccak
 ## Keccak 簡介
 Keccak 是一種 Hash 函式，而所謂的 Hash 函式具有單向特性，也就是輸入值經由 Hash 函式產生出來的輸出有不可回推的特性。據分類來說，Keccak 為 Hash 函式中的密碼雜湊函式（Cryptographic Hash Function)，這種類型的函式所得出的輸出值不會有衝突 (collision) 的情況，因此區塊鏈中，都是使用密碼雜湊函式來進行 Hash 相關的運算。
 
-在密碼雜湊函式中，有幾個常見的系列：MD5、SHA 系列，而此處提到的 Keccak 屬於 SHA-3(第三代）的系列之一。之所以採取 Keccak 是因為 Keccak 採用了海綿函式，相較上一代的 SHA-2 更為快速。除此之外，Keccak 也已經可以抵禦最小複雜度為 2n 的攻擊，相對來說是較為安全的密碼雜湊函式。
+在密碼雜湊函式中，有幾個常見的系列：MD5、SHA 系列，而此處提到的 Keccak 屬於 SHA-3(第三代）的系列之一。之所以採取 Keccak 是因為 Keccak 採用了海綿函式，相較上一代的 SHA-2 更為快速，除此之外，Keccak 也已經可以抵禦最小複雜度為 2n 的攻擊，相對來說是較為安全的密碼雜湊函式。
 
 ### Keccak 支援 SHA-3 的種類
 - n = 224: Keccak [ r = 1152 ,c = 448 ]
