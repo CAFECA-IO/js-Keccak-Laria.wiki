@@ -22,8 +22,8 @@ Keccak 是一種海綿函式，而它之所以稱為海棉函式，是因為運�
 3. Squeezing 階段：
    * Output 產生前 r bits 的 State 作為 Z0
    * 如果 Z0 的長度 > output length n -> 將 Output 出的 State 的前 n bits 的字串作為 Hash value
-   * 反之，如果 Z0 的長度 < output length n -> 將 State 重新放入 function f 做計算，再產生一個 State, 
-     * 若此時產生的 State length >= n bits 就 output 前 n bits 的 State
+   * 反之，如果 Z0 的長度 < output length n -> 將 State 重新放入 function f 做計算，再產生一個 State 作為 Z1
+     * 若此時產生的 State length >= n bits 就將 Output 出的 State 的前 n bits 的字串作為 Hash value
      * 若無則再將 State 放入 function f 中, 直到產生 n bits 以上的 State 為止
 
 ### Keccak 支援 SHA-3 的種類：
