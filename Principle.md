@@ -9,11 +9,7 @@ Principle of Keccak
 
 **備註：**
 
-n 為 output length
-
-r 為 bitrate
-
-c 為 capacity
+n 為 output length , r 為 bitrate , c 為 capacity
 
 
 ![](https://i.imgur.com/GGQTXdg.png)
