@@ -45,6 +45,9 @@ Keccak 是一種海綿函式，而之所以稱為海棉函式，是因為運作�
 ![](https://i.imgur.com/Z6NLCAC.png)
 
 # Structure
+Keccak 函式如下：
+![](https://i.imgur.com/GGQTXdg.png)
+
 ## State Memory
 ## Transforms Function
 ## Padding Function
