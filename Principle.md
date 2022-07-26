@@ -2,10 +2,10 @@ Principle of Keccak
 
 # Overview
 ## Keccak 支援 SHA-3 的種類：
-- n = 224: Keccak[ r = 1152 ,c = 448 ]
-- **n = 256: Keccak[ r = 1088 ,c = 512 ]** (在此使用的是 Keccak 256, 256 的意思是 output 長度為 256 bits)
-- n = 384: Keccak[ r = 832 ,c = 768 ]
-- n = 512: Keccak[ r = 576 ,c = 1024 ]
+- n = 224: Keccak [ r = 1152 ,c = 448 ]
+- **n = 256: Keccak [ r = 1088 ,c = 512 ]** (在此使用的是 Keccak 256, 256 的意思是 output 長度為 256 bits)
+- n = 384: Keccak [ r = 832 ,c = 768 ]
+- n = 512: Keccak [ r = 576 ,c = 1024 ]
 
 **備註：**
 
