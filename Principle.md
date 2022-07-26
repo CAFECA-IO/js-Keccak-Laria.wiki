@@ -2,7 +2,7 @@ Principle of Keccak
 
 # Overview
 ## Keccak 簡介
-Keccak 是一種 Hash 函式，而所謂的 Hash 函式翻成中文為雜湊函式，而雜湊函式具有單向特性，也就是輸入值經由雜湊函式產生出來的輸出有不可回推的特性
+Keccak 是一種 Hash 函式，而所謂的 Hash 函式具有單向特性，也就是輸入值經由 Hash 函式產生出來的輸出有不可回推的特性。
 ## Hash function 之一 ： 密碼雜湊函式
  
 ## Keccak 應用場域
