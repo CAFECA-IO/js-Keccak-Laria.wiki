@@ -22,6 +22,7 @@ Keccak 是一種海綿函式，而它之所以稱為海棉函式，是因為運�
 3. Squeezing 階段：
    * Output 產生前 r bits 的 State 作為 Z0
    * 將所有 P block pad 0 到滿足 r + c = 1600 bits
+   * 如果 Z0 的長度 > output length n -> 將 Output 出的 State 的前 n bits 的字串作為 Hash value
 
 ### Keccak 支援 SHA-3 的種類：
 - n = 224: Keccak [ r = 1152 ,c = 448 ]
