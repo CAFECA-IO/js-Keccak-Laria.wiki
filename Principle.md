@@ -58,4 +58,5 @@ Keccak 是一種海綿函式，而之所以稱為海棉函式，是因為運作�
 ## Squeezed Out
 
 # Reference
-keccak 官方文件： https://keccak.team/obsolete/Keccak-implementation-3.1.pdf
+keccak 官方文件 3.1 版本： https://keccak.team/obsolete/Keccak-implementation-3.1.pdf
+keccak 官方文件 3.0 版本： https://keccak.team/obsolete/Keccak-implementation-3.0.pdf
