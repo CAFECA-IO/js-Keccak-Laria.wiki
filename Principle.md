@@ -47,7 +47,7 @@ Keccak 是一種海綿函式，而之所以稱為海棉函式，是因為運作�
 # Structure
 ![](https://i.imgur.com/GGQTXdg.png)
 
-一個 Keccak 函式需要 input r , c , padding function, f function (以下稱為 Transform function)
+一個 Keccak 函式需要 input r , c , padding function, f function (以下稱為 Transforms function)
 
 ## State Memory
 ## Transforms Function
