@@ -42,7 +42,7 @@ Keccak 是一種海綿函式，而之所以稱為海棉函式，是因為運作�
 
 若轉換成 pseudo code 則為如下：
 
-![](https://i.imgur.com/GGQTXdg.png)
+![](https://i.imgur.com/Z6NLCAC.png)
 
 # Structure
 ## State Memory
