@@ -3,7 +3,8 @@ Principle of Keccak
 # Overview
 ## Keccak 簡介
 Keccak 是一種 Hash 函式，而所謂的 Hash 函式具有單向特性，也就是輸入值經由 Hash 函式產生出來的輸出有不可回推的特性。據分類來說，Keccak 為 Hash 函式中的密碼雜湊函式（Cryptographic Hash Function)，這種類型的函式所得出的輸出值不會有衝突 (collision) 的情況，因此區塊鏈中，都是使用密碼雜湊函式來進行 Hash 相關的運算。
-在密碼雜湊函式中，有幾個常見的系列：MD5、SHA 系列，而其中 Bitcoin 採取的就是 SHA 系列中的 SHA-256。
+
+在密碼雜湊函式中，有幾個常見的系列：MD5、SHA 系列，而此處提到的 Keccak 屬於 SHA-3(第三代）的系列之一。而此處之所以採取 Keccak 256
 
 
 
@@ -18,7 +19,7 @@ Keccak 是一種 Hash 函式，而所謂的 Hash 函式具有單向特性，也�
 
 **備註：**
 
-n 為 output length , r 為 bitrate（中間處理 message 的長度）, c 為 capacity （與 security 相關）
+n 為 output length ， r 為 bitrate（中間處理 message 的長度）， c 為 capacity （與 security 相關）
  
 # Definition
 Keccak 是一種海綿函式，而之所以稱為海棉函式，是因為運作模式包含 Absorbing 吸入 input message bits， Squeezing 擠出 output 作為最後的 Hash value
@@ -26,13 +27,13 @@ Keccak 是一種海綿函式，而之所以稱為海棉函式，是因為運作�
 
 由上圖可知，過程中我們會經歷三個階段： 
 
-(Notes: 以下用到的 n 為 output length , r 為 bitrate（中間處理 message 的長度）, c 為 capacity（與 security 相關))
+(Notes: 以下用到的 n 為 output length ， r 為 bitrate（中間處理 message 的長度）, c 為 capacity（與 security 相關))
 
 1. Padding Message 階段：  
    * 將 Message pad 成 100...01 的格式，並且將 Message 分割成一個一個 r bit 的 P block
 
 2. Absorbing 階段：
-   * 產生一個 r + c = 1600 bits 的 State, 而 State 的格式為 0000..000 (全部為 0, 共 1600 bits)
+   * 產生一個 r + c = 1600 bits 的 State ， 而 State 的格式為 0000..000 (全部為 0, 共 1600 bits)
    * 將所有 P block pad 0 到滿足 r + c = 1600 bits
    * 針對每個 P block 和 State 做 XOR 運算
    * 將 State 放入 function f 中進行運算
@@ -42,7 +43,7 @@ Keccak 是一種海綿函式，而之所以稱為海棉函式，是因為運作�
    * 如果 Z0 的長度 > output length n -> 將 Output 出的 State 的前 n bits 的字串作為 Hash value
    * 反之，如果 Z0 的長度 < output length n -> 將 State 重新放入 function f 做計算，再產生一個 State 作為 Z1
      * 若此時產生的 State length >= n bits 就將 Output 出的 State 的前 n bits 的字串作為 Hash value
-     * 若無則再將 State 放入 function f 中, 直到產生 n bits 以上的 State 為止
+     * 若無則再將 State 放入 function f 中 ， 直到產生 n bits 以上的 State 為止
 
 
 # Structure
