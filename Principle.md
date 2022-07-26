@@ -9,7 +9,7 @@ Principle of Keccak
 
 **備註：**
 
-n 為 output length , r 為 bitrate , c 為 capacity
+n 為 output length , r 為 bitrate （中間處理 message 的長度）, c 為 capacity （與 security 相關）
 
 
 ![](https://i.imgur.com/GGQTXdg.png)
