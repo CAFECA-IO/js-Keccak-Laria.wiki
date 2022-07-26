@@ -3,9 +3,9 @@ Principle of Keccak
 # Overview
 ## Keccak 支援 SHA-3 的種類：
 - n = 224: Keccak[ r = 1152 ,c = 448 ]
-- n = 224: Keccak[ r = 1152 ,c = 448 ]
-- n = 224: Keccak[ r = 1152 ,c = 448 ]
-- n = 224: Keccak[ r = 1152 ,c = 448 ]
+- n = 256: Keccak[ r = 1088 ,c = 512 ]
+- n = 384: Keccak[ r = 832 ,c = 768 ]
+- n = 512: Keccak[ r = 576 ,c = 1024 ]
 
 **備註：**
 
