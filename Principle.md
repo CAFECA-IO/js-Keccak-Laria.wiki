@@ -151,10 +151,22 @@ function Padding(Mbytes || Mbits) {
 ```
 
 # Process
+## Call padding function
+```
+Padding(Mbytes || Mbits);
+```
+
+## Initialize state
+```
+S[x,y] = 0,                               for (x,y) in (0…4,0…4)
+```
+
 ## Absorbs
 ```
 for each block Pi in P
+  // 針對 s[x, y] 和 Pi[x+5y] 進行 xor
   S[x,y] = S[x,y] xor Pi[x+5*y],          for (x,y) such that x+5*y < r/w
+  // call f function
   S = Keccak-f[r+c](S)
 ```
 
@@ -162,8 +174,11 @@ for each block Pi in P
 ```
   Z = empty string
   while output is requested
+    // if Z length > nbits , return Z
     Z = Z || S[x,y],                        for (x,y) such that x+5*y < r/w
+    // call f function
     S = Keccak-f[r+c](S)
+  return Z
 ```
 
 # Reference
