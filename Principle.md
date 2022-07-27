@@ -146,6 +146,10 @@ uint64_t RC[24] = {
 處理的字串有分為 2 種： delimited suffix = D , padding message = P 
 而 Ｍ 為 Message
 
+備註：
+
+![](https://i.imgur.com/Lg7TevQ.png)
+
 ```
 function Padding(Mbytes || Mbits) {
   d = 2^|Mbits| + sum for i=0..|Mbits|-1 of 2^i*Mbits[i]
