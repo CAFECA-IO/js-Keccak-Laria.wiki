@@ -149,7 +149,19 @@ function Padding(Mbytes || Mbits) {
 
 # Process
 ## Absorbs
+```
+for each block Pi in P
+  S[x,y] = S[x,y] xor Pi[x+5*y],          for (x,y) such that x+5*y < r/w
+  S = Keccak-f[r+c](S)
+```
+
 ## Squeezed Out
+```
+  Z = empty string
+  while output is requested
+    Z = Z || S[x,y],                        for (x,y) such that x+5*y < r/w
+    S = Keccak-f[r+c](S)
+```
 
 # Reference
 
