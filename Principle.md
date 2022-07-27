@@ -79,25 +79,7 @@ Definition 中的 R 為此處的 Transform function ， 因此內部會分為 5 
 ```
 
 ρ:
-```
-A[0, 0] = a[0, 0]
-```
-![](https://i.imgur.com/Q6VqQgz.png)
-```
-for t = 0 to 23 do
-A[x, y] = ROT(a[x, y],(t + 1)(t + 2)/2)
-(
-x
-y
-)
-=
-(
-0 1
-2 3) (x
-y
-)
-end for
-```
+![](https://i.imgur.com/Z1osp0K.png)
 
 ι:
 ```
