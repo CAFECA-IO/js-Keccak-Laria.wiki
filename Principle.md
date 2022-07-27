@@ -137,7 +137,7 @@ uint64_t RC[24] = {
 
 ## Padding Function
 處理的字串有分為 2 種： delimited suffix = D , padding message = P 
-而 Ｍ 為 Message bits
+而 Ｍ 為 Message
 
 ```
 function Padding(Mbytes || Mbits) {
