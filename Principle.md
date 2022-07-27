@@ -174,10 +174,10 @@ for each block Pi in P
 ```
   Z = empty string
   while output is requested
-    // if Z length > nbits , return Z
     Z = Z || S[x,y],                        for (x,y) such that x+5*y < r/w
     // call f function
     S = Keccak-f[r+c](S)
+  // if Z length >= nbits , return Z
   return Z
 ```
 
