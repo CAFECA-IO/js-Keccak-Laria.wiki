@@ -66,6 +66,8 @@ function f 為 nr rounds of R 的 置換 function (permutation function) :
 ## Transforms Function
 Definition 中的 f 為此處的 Transform function ， 內部會進行 nr rounds 的 R function ， 而 R function 內部會分為 5 個 function： θ , ρ , π , χ , ι
 
+備註：以下的 rot(W,r) function 是按位循環移位的操作，將位置 i 處的位移動到位置 i+r
+
 **f function:**
 ```
 Keccak-f[b](A) {
@@ -94,7 +96,6 @@ Round[b](A,RC) {
 ```
 
 **個別的 pseudocode**
-
 
 θ:
 
