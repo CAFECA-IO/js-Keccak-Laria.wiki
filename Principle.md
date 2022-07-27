@@ -64,9 +64,9 @@ function f 為 nr rounds of R 的 置換 function (permutation function) :
 
 ## State Memory
 ## Transforms Function
-Definition 中的 R 為此處的 Transform function ， 因此內部會分為 5 個 function：χ , θ , π , ρ , ι
+Definition 中的 f 為此處的 Transform function ， 內部會進行 nr rounds 的 R function ， 而 R function 內部會分為 5 個 function：χ , θ , π , ρ , ι
 
-**R function:**
+**f function:**
 ```
 Keccak-f[b](A) {
   for i in 0…n-1
