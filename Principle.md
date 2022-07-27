@@ -68,7 +68,10 @@ function f 為 nr rounds of R 的 置換 function (permutation function) :
 ## Transforms Function
 Definition 中的 f 為此處的 Transform function ， 內部會進行 nr rounds 的 R function ， 而 R function 內部會分為 5 個 function： θ , ρ , π , χ , ι
 
-備註：以下的 rot(W,r) function 是按位循環移位的操作，將位置 i 處的位移動到位置 i+r
+備註：
+
+以下的 rot(W,r) function 是按位循環移位的操作，將位置 i 處的位移動到位置 i+r
+
 
 **f function:**
 ```
@@ -137,6 +140,10 @@ uint64_t RC[24] = {
     0x0000000080000001, 0x8000000080008008,
 };
 ```
+上述的 r[x,y] 則是 the rotation offsets，可以被當成一組 table 數字
+![](https://i.imgur.com/RSNvrVu.png)
+
+可以 define 成一個二維陣列
 
 ## Padding Function
 處理的字串有分為 2 種： delimited suffix = D , padding message = P 
