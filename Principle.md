@@ -45,7 +45,7 @@ Keccak 是一種海綿函式，而之所以稱為海棉函式，是因為運作�
 ![](https://i.imgur.com/Z6NLCAC.png)
 
 中間會進行的 F function 如下：
-
+1. 設 State = s[w(5y + x) + z] = a[x][y][z]
 ![](https://i.imgur.com/bJqgVtf.png)
 
 
