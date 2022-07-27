@@ -48,9 +48,9 @@ Keccak 是一種海綿函式，而之所以稱為海棉函式，是因為運作�
 
 function f 為 nr rounds of R 的 置換 function (permutation function) :
 
-設 State = s[w(5y + x) + z] = a[x][y][z] , 也就是 s[w(5y + x)] 會映射到 a[x][y][z], 而 x = 0,1,...,4 ; y = 0,1,...,5 ; z = 0,...,2^l - 1 = w
+設 State = s[w(5y + x) + z] = a[x][y][z] ， 也就是 s[w(5y + x)] 會映射到 a[x][y][z] ， 而 x = 0,1,...,4 ; y = 0,1,...,5 ; z = 0,...,2^l - 1 = w
 
-依據上述定義 x 有 5 bits 的空間, y 有 5 bits 的空間，為了符合最終應是 1600 bits 的 state, 1600 = 5 * 5 * w , 可算出 w = 64 , 又因 w = 2^l , 所以可以得出 l = 6, 而 nr (number of rounds) = 12 + 2l = 24
+依據上述定義 x 有 5 bits 的空間 ， y 有 5 bits 的空間 ， 為了符合最終應是 1600 bits 的 state ， 1600 = 5 * 5 * w ， 可算出 w = 64 ， 又因 w = 2^l ， 所以可以得出 l = 6 ， 而 nr (number of rounds) = 12 + 2l = 24
 
 ![](https://i.imgur.com/bJqgVtf.png)
 
