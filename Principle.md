@@ -148,7 +148,11 @@ uint64_t RC[24] = {
 
 備註：
 
+下面的描述假設輸入 M 表示為一串字節 Mbytes，後跟一個數字（可能為零，最多 7 個）尾隨位 Mbits。標準實例通常會添加一些尾隨位以進行域分離。當由字節組成時，這些函數的輸入變為 Mbytes，而 Mbits 僅由使用的實例確定，請參見下表。
+
 ![](https://i.imgur.com/Lg7TevQ.png)
+
+我們採用 Keccak 256 的話 ， M bits 就會為 01
 
 ```
 function Padding(Mbytes || Mbits) {
