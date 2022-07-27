@@ -63,6 +63,8 @@ function f 為 nr rounds of R 的 置換 function (permutation function) :
 一個 Keccak 函式需要 input r ， c ， padding function ， f function (以下稱為 Transforms function)
 
 ## State Memory
+// 不確定要寫哪個部分 因為好像已經包含在 absorb, squeezout 中
+
 ## Transforms Function
 Definition 中的 f 為此處的 Transform function ， 內部會進行 nr rounds 的 R function ， 而 R function 內部會分為 5 個 function： θ , ρ , π , χ , ι
 
