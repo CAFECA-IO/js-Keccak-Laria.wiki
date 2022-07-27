@@ -45,26 +45,7 @@ Keccak 是一種海綿函式，而之所以稱為海棉函式，是因為運作�
 ![](https://i.imgur.com/Z6NLCAC.png)
 
 中間會進行的 F function 如下：
-There are 7 Kђѐѐюј-f permutations, indicated by Kђѐѐюј-f [b], where b = 25 × 2
-ℓ and ℓ
-ranges from 0 to 6. Kђѐѐюј-f [b] is a permutation over Zb
-2
-, where the bits of s are numbered
-7 / 69
-The Kђѐѐюј reference 1. Kђѐѐюј specifications
-from 0 to b − 1. We call b the width of the permutation.
-The permutation Kђѐѐюј-f [b] is described as a sequence of operations on a state a that
-is a three-dimensional array of elements of GF(2), namely a[5][5][w], with w = 2
-ℓ
-. The
-expression a[x][y][z] with x, y ∈ Z5 and z ∈ Zw, denotes the bit in position (x, y, z). It
-follows that indexing starts from zero. The mapping between the bits of s and those of a is
-s[w(5y + x) + z] = a[x][y][z]. Expressions in the x and y coordinates should be taken modulo
-5 and expressions in the z coordinate modulo w. We may sometimes omit the [z] index, both
-the [y][z] indices or all three indices, implying that the statement is valid for all values of the
-omiĴed indices.
-Kђѐѐюј-f [b] is an iterated permutation, consisting of a sequence of nr rounds R, indexed
-with ir from 0 to nr − 1. A round consists of five steps:
+
 ![](https://i.imgur.com/bJqgVtf.png)
 
 
