@@ -64,7 +64,7 @@ function f 為 nr rounds of R 的 置換 function (permutation function) :
 
 ## State Memory
 ## Transforms Function
-Definition 中的 f 為此處的 Transform function ， 內部會進行 nr rounds 的 R function ， 而 R function 內部會分為 5 個 function： θ , π , ρ , χ , ι
+Definition 中的 f 為此處的 Transform function ， 內部會進行 nr rounds 的 R function ， 而 R function 內部會分為 5 個 function： θ , ρ , π , χ , ι
 
 **f function:**
 ```
@@ -100,14 +100,13 @@ Round[b](A,RC) {
 
 ![](https://i.imgur.com/TbGQVvW.png)
 
+ρ:
+
+![](https://i.imgur.com/Z1osp0K.png)
 
 π:
 
 ![](https://i.imgur.com/oXkEp2p.png)
-
-ρ:
-
-![](https://i.imgur.com/Z1osp0K.png)
 
 χ:
 
