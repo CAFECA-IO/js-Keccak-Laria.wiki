@@ -46,7 +46,7 @@ Keccak 是一種海綿函式，而之所以稱為海棉函式，是因為運作�
 
 中間會進行的 F function 如下：
 
-1. function f 為 nr rounds of R 的 置換 function (permutation function) 
+function f 為 nr rounds of R 的 置換 function (permutation function) :
 
 設 State = s[w(5y + x) + z] = a[x][y][z] , 也就是 s[w(5y + x)] 會映射到 a[x][y][z], 而 x = 0,1,...,4 ; y = 0,1,...,5 ; z = 0,...,2^l - 1 = w
 
