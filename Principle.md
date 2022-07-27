@@ -69,11 +69,11 @@ Definition 中的 f 為此處的 Transform function ， 內部會進行 nr round
 **f function:**
 ```
 Keccak-f[b](A) {
-  for i in 0…n-1
+  for i in 0…nr-1
     A = Round[b](A, RC[i])
   return A
 }
-
+// r function
 Round[b](A,RC) {
   # θ step
   C[x] = A[x,0] xor A[x,1] xor A[x,2] xor A[x,3] xor A[x,4],   for x in 0…4
