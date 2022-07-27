@@ -97,7 +97,7 @@ Round[b](A,RC) {
 }
 ```
 
-**個別的 pseudocode**
+**個別的 pseudocode - 官方 reference**
 
 θ:
 
