@@ -67,8 +67,9 @@ function f 為 nr rounds of R 的 置換 function (permutation function) :
 Definition 中的 R 為此處的 Transform function ， 因此內部會分為 5 個 function：χ , θ , π , ρ , ι
 
 χ:
-```
-```
+
+![](https://i.imgur.com/U8P0U3L.png)
+
 
 θ:
 
