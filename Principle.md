@@ -66,6 +66,33 @@ function f 為 nr rounds of R 的 置換 function (permutation function) :
 ## Transforms Function
 Definition 中的 R 為此處的 Transform function ， 因此內部會分為 5 個 function：χ , θ , π , ρ , ι
 
+整體的 
+```
+Keccak-f[b](A) {
+  for i in 0…n-1
+    A = Round[b](A, RC[i])
+  return A
+}
+
+Round[b](A,RC) {
+  # θ step
+  C[x] = A[x,0] xor A[x,1] xor A[x,2] xor A[x,3] xor A[x,4],   for x in 0…4
+  D[x] = C[x-1] xor rot(C[x+1],1),                             for x in 0…4
+  A[x,y] = A[x,y] xor D[x],                           for (x,y) in (0…4,0…4)
+
+  # ρ and π steps
+  B[y,2*x+3*y] = rot(A[x,y], r[x,y]),                 for (x,y) in (0…4,0…4)
+
+  # χ step
+  A[x,y] = B[x,y] xor ((not B[x+1,y]) and B[x+2,y]),  for (x,y) in (0…4,0…4)
+
+  # ι step
+  A[0,0] = A[0,0] xor RC
+
+  return A
+}
+```
+
 χ:
 
 ![](https://i.imgur.com/U8P0U3L.png)
