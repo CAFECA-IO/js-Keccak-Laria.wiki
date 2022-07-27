@@ -52,6 +52,7 @@ function f 為 nr rounds of R 的 置換 function (permutation function) :
 
 依據上述定義 x 有 5 bits 的空間 ， y 有 5 bits 的空間 ， 為了符合最終應是 1600 bits 的 state ， 1600 = 5 * 5 * w ， 可算出 w = 64 ， 又因 w = 2^l ， 所以可以得出 l = 6 ， 而 nr (number of rounds) = 12 + 2l = 24
 
+以下為 R function 的內容，包含下面所述的 5 個算式
 ![](https://i.imgur.com/bJqgVtf.png)
 
 
