@@ -79,6 +79,7 @@ Definition 中的 R 為此處的 Transform function ， 因此內部會分為 5 
 ```
 
 ρ:
+
 ![](https://i.imgur.com/Z1osp0K.png)
 
 ι:
