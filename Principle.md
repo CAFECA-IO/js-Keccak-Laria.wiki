@@ -71,8 +71,9 @@ Definition 中的 R 為此處的 Transform function ， 因此內部會分為 5 
 ```
 
 θ:
-```
-```
+
+![](https://i.imgur.com/TbGQVvW.png)
+
 
 π:
 
