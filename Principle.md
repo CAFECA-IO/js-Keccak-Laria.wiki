@@ -136,6 +136,16 @@ uint64_t RC[24] = {
 ```
 
 ## Padding Function
+處理的字串有分為 2 種： delimited suffix = D , padding message = P 
+而 Ｍ 為 Message bits
+
+```
+function Padding(Mbytes || Mbits) {
+  d = 2^|Mbits| + sum for i=0..|Mbits|-1 of 2^i*Mbits[i]
+  P = Mbytes || d || 0x00 || … || 0x00
+  P = P xor (0x00 || … || 0x00 || 0x80)
+}
+```
 
 # Process
 ## Absorbs
