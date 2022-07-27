@@ -57,15 +57,36 @@ function f 為 nr rounds of R 的 置換 function (permutation function) :
 以下為 R function 的內容，包含下面所述的 5 個算式
 ![](https://i.imgur.com/bJqgVtf.png)
 
-
-
 # Structure
 ![](https://i.imgur.com/GGQTXdg.png)
 
-一個 Keccak 函式需要 input r , c , padding function, f function (以下稱為 Transforms function)
+一個 Keccak 函式需要 input r ， c ， padding function ， f function (以下稱為 Transforms function)
 
 ## State Memory
 ## Transforms Function
+Definition 中的 R 為此處的 Transform function ， 因此內部會分為 5 個 function：χ , θ , π , ρ , ι
+
+χ:
+```
+```
+
+θ:
+```
+```
+
+π:
+```
+```
+
+ρ:
+```
+```
+
+ι:
+```
+```
+
+
 ## Padding Function
 
 # Process
